@@ -19,6 +19,7 @@ I got into security through competition. Three trips to the **CyberPatriot natio
 - **[iSpeak](https://github.com/agh0sh/Gator-Hack)** — an accessibility platform built at GatorHack that lets people with ALS or severe paralysis control a device entirely with eye/head movement: messages, email, appointments, emergency contacts, all hands-free. The project I'm proudest of, honestly.
 - **[GNVBNG website](https://gnvbng-website.vercel.app)** — designed and rebuilt the Gainesville Bengali Association's site from scratch ([repo](https://github.com/agh0sh/gnvbng-website-real)): React + TypeScript, custom Bengali-inspired design system, cut 60+ template dependencies down to 5.
 - **[PhishNet](https://github.com/agh0sh/phishnet)** — ML phishing detection for URLs and email: 40 lexical features, RandomForest trained on 235K real URLs (99.35% held-out accuracy), explainable risk scores with plain-English signals, CLI + web UI.
+- **[SignalDesk](https://signaldesk-agh0sh.vercel.app)** ([repo](https://github.com/agh0sh/signaldesk)) — stock research assistant: technicals, news/catalyst detection, scenario analysis for binary-event names, and an ML signal with a walk-forward backtest reported honestly next to a naive baseline (spoiler: no free lunch, and the README shows the receipts).
 - A CT-scan organ classifier trained on UF's HiPerGator supercomputer, a modular Python security toolkit (phishing detection, password entropy, malicious URL classification), a tennis match simulator with stat-weighted outcome modeling, and more pen-testing labs than I can count.
 
 ## Toolbox
@@ -33,4 +34,4 @@ Internships and research where AI meets security — agent evaluation, adversari
 
 📫 [helloaarong@gmail.com](mailto:helloaarong@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aaron-ghosh-2349a2372/)
 
-*Currently building in public: a stock research assistant.*
+
