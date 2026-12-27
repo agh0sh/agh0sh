@@ -6,8 +6,8 @@ I got into security through competition. Three trips to the **CyberPatriot natio
 
 ## What I'm doing now
 
-- 🧪 **AI Model Training Fellow, Handshake AI** — 20 large-scale initiatives on response quality, safety alignment, and robustness. Basically: find where models fail, label it well, make them fail less.
-- ⚙️ **GTM Engineer Intern, North Star Signals** — building a LinkedIn outreach automation platform from scratch, plus the HubSpot/Salesforce/Zapier/n8n/Clay plumbing behind it. Automation is just security thinking pointed at a different system: find the repetitive, fragile parts and engineer them away.
+- 🧪 **AI Model Training Fellow, Handshake AI** — 32 large-scale initiatives on response quality, safety alignment, and robustness. Basically: find where models fail, label it well, make them fail less.
+- ⚙️ **Junior GTM Engineering Intern, North Star Signals** — building a LinkedIn outreach automation platform from scratch, plus the HubSpot/Salesforce/Zapier/n8n/Clay plumbing behind it. Automation is just security thinking pointed at a different system: find the repetitive, fragile parts and engineer them away.
 
 ## Where I've researched
 
